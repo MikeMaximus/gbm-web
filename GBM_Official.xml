@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <?xml-stylesheet type="text/xsl" href="GBM_Official.xsl"?>
-<gbm xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Exported="1788868619" TotalConfigurations="742" AppVer="145">
+<gbm xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Exported="1793437912" TotalConfigurations="756" AppVer="145">
   <Game>
     <ID>aa50a788-7366-4853-865d-7aa78dd5bc0e</ID>
     <Name>1954 Alcatraz</Name>
@@ -3171,10 +3171,39 @@
     <ConfigLinks />
   </Game>
   <Game>
+    <ID>35e8f502-be57-4447-93f5-8ba2190ff01b</ID>
+    <Name>Capitalism Plus</Name>
+    <ProcessName>CapPlus</ProcessName>
+    <Parameter />
+    <Path />
+    <FolderSave>false</FolderSave>
+    <AppendTimeStamp>false</AppendTimeStamp>
+    <BackupLimit>0</BackupLimit>
+    <FileType>CAPITAL.CFG:CAPITAL.HOF:CAPITAL.SND:CAPSCRN.CFG:*.SAV</FileType>
+    <ExcludeList />
+    <MonitorOnly>false</MonitorOnly>
+    <Comments />
+    <IsRegEx>false</IsRegEx>
+    <RecurseSubFolders>false</RecurseSubFolders>
+    <OS>1</OS>
+    <UseWindowTitle>false</UseWindowTitle>
+    <Differential>false</Differential>
+    <DiffInterval>0</DiffInterval>
+    <Tags>
+      <Tag>
+        <Name>GOG</Name>
+      </Tag>
+      <Tag>
+        <Name>Official</Name>
+      </Tag>
+    </Tags>
+    <ConfigLinks />
+  </Game>
+  <Game>
     <ID>714299b0-6cc8-4af4-a490-40fa94a7ed0c</ID>
     <Name>Capitalism Plus</Name>
-    <ProcessName>DOSBox</ProcessName>
-    <Parameter>-conf "..\dosboxCapPlus.conf" -conf "..\dosboxCapPlus_single.conf" -noconsole -c "exit"</Parameter>
+    <ProcessName>^([dD][Oo][sS][Bb][Oo][xX])$</ProcessName>
+    <Parameter>dosboxCapPlus.conf</Parameter>
     <Path>..\cloud_saves</Path>
     <FolderSave>true</FolderSave>
     <AppendTimeStamp>false</AppendTimeStamp>
@@ -5404,6 +5433,38 @@
       </Tag>
       <Tag>
         <Name>Official</Name>
+      </Tag>
+    </Tags>
+    <ConfigLinks />
+  </Game>
+  <Game>
+    <ID>416d1bb9-7db2-4e5d-bbd9-758b20fa7baa</ID>
+    <Name>Diablo 2</Name>
+    <ProcessName>Game</ProcessName>
+    <Parameter />
+    <Path>%USERPROFILE%\Saved Games\Diablo II</Path>
+    <FolderSave>true</FolderSave>
+    <AppendTimeStamp>false</AppendTimeStamp>
+    <BackupLimit>0</BackupLimit>
+    <FileType />
+    <ExcludeList />
+    <MonitorOnly>false</MonitorOnly>
+    <Comments />
+    <IsRegEx>false</IsRegEx>
+    <RecurseSubFolders>true</RecurseSubFolders>
+    <OS>1</OS>
+    <UseWindowTitle>false</UseWindowTitle>
+    <Differential>false</Differential>
+    <DiffInterval>0</DiffInterval>
+    <Tags>
+      <Tag>
+        <Name>Blizzard</Name>
+      </Tag>
+      <Tag>
+        <Name>Official</Name>
+      </Tag>
+      <Tag>
+        <Name>Retail</Name>
       </Tag>
     </Tags>
     <ConfigLinks />
@@ -7711,6 +7772,35 @@
     <ConfigLinks />
   </Game>
   <Game>
+    <ID>16a45038-0648-4a2d-9462-6eef479f9fb5</ID>
+    <Name>Forsaken Remastered</Name>
+    <ProcessName>selkis_x64</ProcessName>
+    <Parameter />
+    <Path>%APPDATA%\Nightdive Studios\Forsaken EX\saves</Path>
+    <FolderSave>true</FolderSave>
+    <AppendTimeStamp>false</AppendTimeStamp>
+    <BackupLimit>0</BackupLimit>
+    <FileType />
+    <ExcludeList />
+    <MonitorOnly>false</MonitorOnly>
+    <Comments />
+    <IsRegEx>false</IsRegEx>
+    <RecurseSubFolders>true</RecurseSubFolders>
+    <OS>1</OS>
+    <UseWindowTitle>false</UseWindowTitle>
+    <Differential>false</Differential>
+    <DiffInterval>0</DiffInterval>
+    <Tags>
+      <Tag>
+        <Name>GOG</Name>
+      </Tag>
+      <Tag>
+        <Name>Official</Name>
+      </Tag>
+    </Tags>
+    <ConfigLinks />
+  </Game>
+  <Game>
     <ID>0b185e46-7eac-442a-94ba-086114b66dda</ID>
     <Name>Freedom Force</Name>
     <ProcessName>fforce</ProcessName>
@@ -8025,6 +8115,35 @@
     <Tags>
       <Tag>
         <Name>EGS</Name>
+      </Tag>
+      <Tag>
+        <Name>Official</Name>
+      </Tag>
+    </Tags>
+    <ConfigLinks />
+  </Game>
+  <Game>
+    <ID>98883a01-1735-46be-929c-db3be16b77a6</ID>
+    <Name>Ghostwire: Tokyo</Name>
+    <ProcessName>GWT</ProcessName>
+    <Parameter />
+    <Path>%USERPROFILE%\Saved Games\TangoGameworks\GhostWire Tokyo GOG\Saved\SaveGames</Path>
+    <FolderSave>true</FolderSave>
+    <AppendTimeStamp>false</AppendTimeStamp>
+    <BackupLimit>0</BackupLimit>
+    <FileType />
+    <ExcludeList />
+    <MonitorOnly>false</MonitorOnly>
+    <Comments />
+    <IsRegEx>false</IsRegEx>
+    <RecurseSubFolders>true</RecurseSubFolders>
+    <OS>1</OS>
+    <UseWindowTitle>false</UseWindowTitle>
+    <Differential>false</Differential>
+    <DiffInterval>0</DiffInterval>
+    <Tags>
+      <Tag>
+        <Name>GOG</Name>
       </Tag>
       <Tag>
         <Name>Official</Name>
@@ -10405,6 +10524,64 @@
     <ConfigLinks />
   </Game>
   <Game>
+    <ID>d7ba8d63-3822-4476-a439-b48ef6c00233</ID>
+    <Name>Legacy of Kain: Defiance Remastered</Name>
+    <ProcessName>defiance</ProcessName>
+    <Parameter />
+    <Path>%USERPROFILE%\Saved Games\Legacy of Kain - Defiance</Path>
+    <FolderSave>true</FolderSave>
+    <AppendTimeStamp>false</AppendTimeStamp>
+    <BackupLimit>0</BackupLimit>
+    <FileType />
+    <ExcludeList>settings.dat</ExcludeList>
+    <MonitorOnly>false</MonitorOnly>
+    <Comments />
+    <IsRegEx>false</IsRegEx>
+    <RecurseSubFolders>true</RecurseSubFolders>
+    <OS>1</OS>
+    <UseWindowTitle>false</UseWindowTitle>
+    <Differential>false</Differential>
+    <DiffInterval>0</DiffInterval>
+    <Tags>
+      <Tag>
+        <Name>GOG</Name>
+      </Tag>
+      <Tag>
+        <Name>Official</Name>
+      </Tag>
+    </Tags>
+    <ConfigLinks />
+  </Game>
+  <Game>
+    <ID>2c8de148-6518-42ce-b6cb-718f366ded72</ID>
+    <Name>Legacy of Kain: Soul Reaver 1 &amp; 2 Remastered</Name>
+    <ProcessName>SRX</ProcessName>
+    <Parameter />
+    <Path>%APPDATA%\SRX</Path>
+    <FolderSave>true</FolderSave>
+    <AppendTimeStamp>false</AppendTimeStamp>
+    <BackupLimit>0</BackupLimit>
+    <FileType />
+    <ExcludeList />
+    <MonitorOnly>false</MonitorOnly>
+    <Comments />
+    <IsRegEx>false</IsRegEx>
+    <RecurseSubFolders>true</RecurseSubFolders>
+    <OS>1</OS>
+    <UseWindowTitle>false</UseWindowTitle>
+    <Differential>false</Differential>
+    <DiffInterval>0</DiffInterval>
+    <Tags>
+      <Tag>
+        <Name>GOG</Name>
+      </Tag>
+      <Tag>
+        <Name>Official</Name>
+      </Tag>
+    </Tags>
+    <ConfigLinks />
+  </Game>
+  <Game>
     <ID>0221b2a1-1d6a-4679-bc7d-f46703b46e2a</ID>
     <Name>Legend</Name>
     <ProcessName>legend</ProcessName>
@@ -12413,6 +12590,35 @@
     <ConfigLinks />
   </Game>
   <Game>
+    <ID>b8d1360d-a6d1-46f6-aac4-6df8e3095724</ID>
+    <Name>Nox</Name>
+    <ProcessName>Game</ProcessName>
+    <Parameter />
+    <Path>Save</Path>
+    <FolderSave>true</FolderSave>
+    <AppendTimeStamp>false</AppendTimeStamp>
+    <BackupLimit>0</BackupLimit>
+    <FileType />
+    <ExcludeList />
+    <MonitorOnly>false</MonitorOnly>
+    <Comments />
+    <IsRegEx>false</IsRegEx>
+    <RecurseSubFolders>true</RecurseSubFolders>
+    <OS>1</OS>
+    <UseWindowTitle>false</UseWindowTitle>
+    <Differential>false</Differential>
+    <DiffInterval>0</DiffInterval>
+    <Tags>
+      <Tag>
+        <Name>GOG</Name>
+      </Tag>
+      <Tag>
+        <Name>Official</Name>
+      </Tag>
+    </Tags>
+    <ConfigLinks />
+  </Game>
+  <Game>
     <ID>6d09ddbb-67b7-4e07-a4a6-e2494e227792</ID>
     <Name>Nox Archaist</Name>
     <ProcessName>noxarchaist</ProcessName>
@@ -12471,6 +12677,35 @@
     <ConfigLinks />
   </Game>
   <Game>
+    <ID>ceb99eed-cfd1-48f4-98ae-1454e41ecbde</ID>
+    <Name>Obenseuer</Name>
+    <ProcessName>Obenseuer</ProcessName>
+    <Parameter />
+    <Path>%LOCALAPPDATA%Low\Loiste Interactive\Obenseuer\Saves</Path>
+    <FolderSave>true</FolderSave>
+    <AppendTimeStamp>false</AppendTimeStamp>
+    <BackupLimit>0</BackupLimit>
+    <FileType />
+    <ExcludeList />
+    <MonitorOnly>false</MonitorOnly>
+    <Comments />
+    <IsRegEx>false</IsRegEx>
+    <RecurseSubFolders>true</RecurseSubFolders>
+    <OS>1</OS>
+    <UseWindowTitle>false</UseWindowTitle>
+    <Differential>false</Differential>
+    <DiffInterval>0</DiffInterval>
+    <Tags>
+      <Tag>
+        <Name>Official</Name>
+      </Tag>
+      <Tag>
+        <Name>Steam</Name>
+      </Tag>
+    </Tags>
+    <ConfigLinks />
+  </Game>
+  <Game>
     <ID>9a7ad0e2-b9b3-4b7b-9115-920f53ca7d5c</ID>
     <Name>Oceanhorn: Monster of Uncharted Seas</Name>
     <ProcessName>Oceanhorn</ProcessName>
@@ -12495,6 +12730,35 @@
       </Tag>
       <Tag>
         <Name>Steam</Name>
+      </Tag>
+    </Tags>
+    <ConfigLinks />
+  </Game>
+  <Game>
+    <ID>2cc51cb4-177f-4ca2-ad11-01b05e55fbe5</ID>
+    <Name>Octopath Traveler</Name>
+    <ProcessName>Octopath_Traveler</ProcessName>
+    <Parameter />
+    <Path>%USERDOCUMENTS%\My Games\Octopath_Traveler</Path>
+    <FolderSave>true</FolderSave>
+    <AppendTimeStamp>false</AppendTimeStamp>
+    <BackupLimit>0</BackupLimit>
+    <FileType />
+    <ExcludeList>Config:Logs</ExcludeList>
+    <MonitorOnly>false</MonitorOnly>
+    <Comments />
+    <IsRegEx>false</IsRegEx>
+    <RecurseSubFolders>true</RecurseSubFolders>
+    <OS>1</OS>
+    <UseWindowTitle>false</UseWindowTitle>
+    <Differential>false</Differential>
+    <DiffInterval>0</DiffInterval>
+    <Tags>
+      <Tag>
+        <Name>GOG</Name>
+      </Tag>
+      <Tag>
+        <Name>Official</Name>
       </Tag>
     </Tags>
     <ConfigLinks />
@@ -13577,6 +13841,35 @@
       </Tag>
       <Tag>
         <Name>SteamCloud</Name>
+      </Tag>
+    </Tags>
+    <ConfigLinks />
+  </Game>
+  <Game>
+    <ID>edb683b2-00b6-4119-aa69-8a8911e4a64a</ID>
+    <Name>PowerSlave Exhumed</Name>
+    <ProcessName>^anubis_Shipping_(.*)_x64$</ProcessName>
+    <Parameter />
+    <Path>%USERPROFILE%\Saved Games\Nightdive Studios\Powerslave EX\saves</Path>
+    <FolderSave>true</FolderSave>
+    <AppendTimeStamp>false</AppendTimeStamp>
+    <BackupLimit>0</BackupLimit>
+    <FileType />
+    <ExcludeList />
+    <MonitorOnly>false</MonitorOnly>
+    <Comments />
+    <IsRegEx>true</IsRegEx>
+    <RecurseSubFolders>true</RecurseSubFolders>
+    <OS>1</OS>
+    <UseWindowTitle>false</UseWindowTitle>
+    <Differential>false</Differential>
+    <DiffInterval>0</DiffInterval>
+    <Tags>
+      <Tag>
+        <Name>GOG</Name>
+      </Tag>
+      <Tag>
+        <Name>Official</Name>
       </Tag>
     </Tags>
     <ConfigLinks />
@@ -14961,6 +15254,35 @@
     <ConfigLinks />
   </Game>
   <Game>
+    <ID>d32b7492-1142-4723-8f5d-cfff96e17996</ID>
+    <Name>Road Redemption</Name>
+    <ProcessName>Road Redemption</ProcessName>
+    <Parameter />
+    <Path>%USERDOCUMENTS%\Road Redemption\Saves</Path>
+    <FolderSave>true</FolderSave>
+    <AppendTimeStamp>false</AppendTimeStamp>
+    <BackupLimit>0</BackupLimit>
+    <FileType />
+    <ExcludeList />
+    <MonitorOnly>false</MonitorOnly>
+    <Comments />
+    <IsRegEx>false</IsRegEx>
+    <RecurseSubFolders>true</RecurseSubFolders>
+    <OS>1</OS>
+    <UseWindowTitle>false</UseWindowTitle>
+    <Differential>false</Differential>
+    <DiffInterval>0</DiffInterval>
+    <Tags>
+      <Tag>
+        <Name>GOG</Name>
+      </Tag>
+      <Tag>
+        <Name>Official</Name>
+      </Tag>
+    </Tags>
+    <ConfigLinks />
+  </Game>
+  <Game>
     <ID>2b51c6b9-7d46-4676-987e-96bb2ecb39d5</ID>
     <Name>RoboCop: Rogue City</Name>
     <ProcessName>RoboCop-Win64-Shipping</ProcessName>
@@ -16018,6 +16340,35 @@
       </Tag>
       <Tag>
         <Name>GOG</Name>
+      </Tag>
+      <Tag>
+        <Name>Official</Name>
+      </Tag>
+    </Tags>
+    <ConfigLinks />
+  </Game>
+  <Game>
+    <ID>18717863-1fe5-488b-82d1-bcc80d28cb67</ID>
+    <Name>Shogun Showdown</Name>
+    <ProcessName>ShogunShowdown</ProcessName>
+    <Parameter />
+    <Path>%LOCALAPPDATA%Low\Roboatino\ShogunShowdown</Path>
+    <FolderSave>true</FolderSave>
+    <AppendTimeStamp>false</AppendTimeStamp>
+    <BackupLimit>0</BackupLimit>
+    <FileType />
+    <ExcludeList />
+    <MonitorOnly>false</MonitorOnly>
+    <Comments />
+    <IsRegEx>false</IsRegEx>
+    <RecurseSubFolders>true</RecurseSubFolders>
+    <OS>1</OS>
+    <UseWindowTitle>false</UseWindowTitle>
+    <Differential>false</Differential>
+    <DiffInterval>0</DiffInterval>
+    <Tags>
+      <Tag>
+        <Name>EGS</Name>
       </Tag>
       <Tag>
         <Name>Official</Name>
@@ -19569,6 +19920,35 @@
     <ConfigLinks />
   </Game>
   <Game>
+    <ID>6ffeed2b-bc3f-4477-a6e0-08c5d62560bb</ID>
+    <Name>Theme Hospital (CorsixTH)</Name>
+    <ProcessName>CorsixTH</ProcessName>
+    <Parameter />
+    <Path>%APPDATA%\CorsixTH\Saves</Path>
+    <FolderSave>true</FolderSave>
+    <AppendTimeStamp>false</AppendTimeStamp>
+    <BackupLimit>0</BackupLimit>
+    <FileType />
+    <ExcludeList />
+    <MonitorOnly>false</MonitorOnly>
+    <Comments />
+    <IsRegEx>false</IsRegEx>
+    <RecurseSubFolders>true</RecurseSubFolders>
+    <OS>1</OS>
+    <UseWindowTitle>false</UseWindowTitle>
+    <Differential>false</Differential>
+    <DiffInterval>0</DiffInterval>
+    <Tags>
+      <Tag>
+        <Name>Official</Name>
+      </Tag>
+      <Tag>
+        <Name>Port</Name>
+      </Tag>
+    </Tags>
+    <ConfigLinks />
+  </Game>
+  <Game>
     <ID>2fc4a81a-4cac-4b0a-b96f-598c00742674</ID>
     <Name>They Are Billions</Name>
     <ProcessName>^TheyAreBillions(_x86)?$</ProcessName>
@@ -20870,6 +21250,38 @@
       </Tag>
       <Tag>
         <Name>Official</Name>
+      </Tag>
+    </Tags>
+    <ConfigLinks />
+  </Game>
+  <Game>
+    <ID>e997f8a2-e41e-40b6-9e71-fbfaed25670f</ID>
+    <Name>Warcraft III</Name>
+    <ProcessName>war3</ProcessName>
+    <Parameter />
+    <Path>save</Path>
+    <FolderSave>true</FolderSave>
+    <AppendTimeStamp>false</AppendTimeStamp>
+    <BackupLimit>0</BackupLimit>
+    <FileType />
+    <ExcludeList />
+    <MonitorOnly>false</MonitorOnly>
+    <Comments />
+    <IsRegEx>false</IsRegEx>
+    <RecurseSubFolders>true</RecurseSubFolders>
+    <OS>1</OS>
+    <UseWindowTitle>false</UseWindowTitle>
+    <Differential>false</Differential>
+    <DiffInterval>0</DiffInterval>
+    <Tags>
+      <Tag>
+        <Name>Blizzard</Name>
+      </Tag>
+      <Tag>
+        <Name>Official</Name>
+      </Tag>
+      <Tag>
+        <Name>Retail</Name>
       </Tag>
     </Tags>
     <ConfigLinks />
