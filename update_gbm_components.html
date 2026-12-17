@@ -1,0 +1,102 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta name="generator" content="HTML Tidy for HTML5 for Windows version 5.1.25" />
+  <meta http-equiv="Content-Type" content="text/html; charset=us-ascii" />
+  <meta name="description" content="Game Backup Monitor - Automatically backup your save games and add cloud support to any game for free!" />
+  <meta name="keywords" content="Game, Games, Save, Saves, Saved, Backup, Restore, Sync, Download, Cloud, Dropbox, GOG, Steam, Origin, Time, Monitor, PC" />
+  <meta name="author" content="Michael J. Seiferling" />
+  <title>Game Backup Monitor [Updating Components Help]</title>
+  <script type="text/javascript" language="javascript" src="script/jquery-1.10.2.min.js">
+  </script>
+  <script type="text/javascript" language="javascript" src="script/jquery.hoverIntent.min.js">
+  </script>
+  <link rel="stylesheet" type="text/css" href="styles/styles.css" />
+  <link rel="shortcut icon" href="images/gbm.ico" />
+</head>
+<body>
+  <div id="top">
+    <!--Include the Header (Starts Content)-->
+    <script type="text/javascript">
+    //<![CDATA[
+        $(function(){
+                $("#header").load("header.html");
+        });
+    //]]>
+    </script>
+    <div id="header"></div>
+    <div id="content">
+      <div id="leftcontent">
+        <div class="pageSection">
+          <div class="pageSectionHeader">
+            How to manually update SQLite & 7-Zip in Game Backup Monitor
+          </div>
+          <div class="pageSectionContent">
+            <h4>This page will describe how to manually update Game Backup Monitor's SQLite and 7-Zip components.</h4>
+            <p>These instructions are for Windows, on Linux GBM will use your distros packaged SQLite3 and 7-Zip versions.</p>
+            <p>This is a fairly simple procedure that involves downloading files, extracting from an archive and file renaming/copying.</p>            
+            <ol>
+                <li>Shut down GBM, make sure you don't just minimize it to the tray.</li>
+                <li>Download the latest versions of 7-Zip and SQLite:
+                  <ol>
+                    <li>Visit <a href="https://7-zip.org/download.html">7-Zip's download page</a> and download the <b>7-Zip Extra: standalone console version</b>.
+                    <br /><br /><img class="manual" src="images/manual/update_components_02.jpg" width="764" height="268" alt="7-Zip" /><br />
+                    </li>
+                    <li>Visit <a href="https://sqlite.org/download.html">SQLite's download page</a> and download the <b>precompiled binary for Windows</b> for the version of GBM you use, x86 or x64.
+                    <br /><br /><img class="manual" src="images/manual/update_components_01.jpg" width="764" height="275" alt="SQLite" /><br />
+                    </li>
+                  </ol>
+                </li>
+                <li>Once the files are downloaded, use your archive software of choice and extract them to a location on your hard drive.  The SQLite location will be temporary, but choose a permenant location for the 7-Zip files.</li>
+                <li>Update SQLite:
+                  <ol>
+                    <li>Browse to your GBM installation folder and rename sqlite3.dll to sqlite3.old.</li>
+                    <li>Browse to the location of the extracted SQLite files.</li>
+                    <li>Copy the new <b>sqlite3.dll</b> file from that location to your GBM installation folder.</li>
+                    <li>If you have issues after updating, browse to the GBM installation folder and delete sqlite3.dll then rename sqlite3.old back to sqlite3.dll.</li>
+                  </ol>
+                </li>
+                <li>Update 7-Zip:
+                  <ol>
+                    <li>Make a note of the location of your extracted 7-Zip files and start GBM.</li>
+                    <li>Open File -> Settings -> 7-Zip and click the (...) Browse button beside <b>Custom Location:</b>
+                    <br /><br /><img class="manual" src="images/manual/update_components_03.jpg" width="579" height="476" alt="GBM Settings" /><br />
+                    </li>
+                    <li>Browse to the location of your extracted 7-Zip files, choose the appropriate <b>7za.exe</b> for your version of GBM and click <b>Open</b>.
+                      <ul>
+                        <li>The x86 version of GBM should use the 7za.exe in the base folder.</li>
+                        <li>The x64 version of GBM should use the 7za.exe in the x64 folder.</li>                        
+                      </ul>
+                    </li>
+                    <li>The version number of the 7za.exe you selected will now be displayed in the "Version Information" section.</li>
+                    <li>Click <b>Save</b> on the Settings window to commit your changes.</li>
+                  </ol>
+                </li>
+                <li>Testing your changes:
+                  <ol>
+                    <li>Open Help -> About to verify that GBM is using the correct version of SQLite.</li>
+                    <li>You should have verifed your 7za version in the last step, but you can also do a test backup or restore and verify in the log output that the correct version is being used.</li>
+                  </ol>
+                </li>       
+            </ol>
+            <h4>You're now finished updating Game Backup Monitor's SQLite and 7-Zip components.</h4>
+          </div>
+          <div class="pageSectionFooter">
+            <a href="#">Back to Top</a>
+          </div>
+        </div>        
+      </div><!--End Left Panel-->
+    </div><!--Include the Footer-->
+      <script type="text/javascript">
+      //<![CDATA[
+                $(function(){
+                        $("#footer").load("footer.html");
+                });
+      //]]>
+      </script>
+      <div id="footer"></div><!--End Content-->
+    </div><!--End Top-->
+  </div>
+</body>
+</html>
